@@ -157,3 +157,23 @@ a { color: inherit; text-decoration: none; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* Logo */
+.brand-mark { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; border: 1px solid rgba(245, 176, 65, .45); }
+.brand-mark-sm { width: 32px; height: 32px; border-radius: 8px; }
+
+/* Hero with crest */
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
+.hero-crest { margin: 0; justify-self: end; }
+.hero-copy { min-width: 0; }
+.hero-grid .hero-copy h1 { font-size: clamp(2.2rem, 4.4vw, 3.7rem); }
+.hero-crest img {
+  display: block; width: 100%; max-width: 440px; height: auto; border-radius: 22px;
+  border: 1px solid rgba(245, 176, 65, .35);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, .55), 0 0 60px rgba(245, 176, 65, .12);
+}
+@media (max-width: 960px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+  .hero-crest { justify-self: center; }
+  .hero-crest img { max-width: 320px; }
+}
