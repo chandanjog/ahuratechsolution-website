@@ -160,8 +160,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Logo */
-.brand-mark { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; border: 1px solid rgba(212, 166, 74, .45); }
-.brand-mark-sm { width: 32px; height: 32px; border-radius: 8px; }
+.brand-mark { width: 48px; height: 47px; object-fit: contain; border-radius: 6px; }
+.brand-mark-sm { width: 40px; height: 39px; }
 
 /* Hero with crest */
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
