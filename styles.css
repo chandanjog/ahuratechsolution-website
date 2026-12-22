@@ -38,8 +38,8 @@ a { color: inherit; text-decoration: none; }
 
 /* Nav */
 .nav { position: sticky; top: 0; z-index: 50; background: rgba(13, 11, 10, .85); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
-.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; }
-.brand { display: flex; align-items: center; gap: .7rem; font-family: 'Cinzel', serif; font-size: 1.15rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+.brand { display: flex; align-items: center; gap: .8rem; font-family: 'Cinzel', serif; font-size: 1.25rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .brand strong { color: var(--gold); font-weight: 700; }
 .nav-links { display: flex; align-items: center; gap: 1.8rem; font-size: .95rem; }
 .nav-links a:not(.btn) { color: var(--muted); transition: color .2s; }
@@ -148,7 +148,7 @@ a { color: inherit; text-decoration: none; }
 }
 @media (max-width: 720px) {
   .nav-toggle { display: flex; }
-  .nav-links { position: absolute; top: 70px; left: 0; right: 0; flex-direction: column; gap: 1.2rem; padding: 1.5rem; background: var(--bg); border-bottom: 1px solid var(--border); display: none; }
+  .nav-links { position: absolute; top: 84px; left: 0; right: 0; flex-direction: column; gap: 1.2rem; padding: 1.5rem; background: var(--bg); border-bottom: 1px solid var(--border); display: none; }
   .nav-links.open { display: flex; }
   .grid-3, .grid-2, .steps, .hero-stats { grid-template-columns: 1fr; }
   .hero { padding: 5rem 0 3.5rem; }
@@ -160,8 +160,8 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* Logo */
-.brand-mark { width: 48px; height: 47px; object-fit: contain; border-radius: 6px; }
-.brand-mark-sm { width: 40px; height: 39px; }
+.brand-mark { width: 68px; height: 66px; object-fit: contain; border-radius: 6px; }
+.brand-mark-sm { width: 56px; height: 55px; }
 
 /* Hero with crest */
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 3rem; align-items: center; }
